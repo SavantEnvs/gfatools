@@ -1,0 +1,9 @@
+Number of segments: 8
+Number of links: 11
+Number of arcs: 22
+Max rank: 1
+Total segment length: 17572
+Average segment length: 2196.500
+Sum of rank-0 segment lengths: 16569
+Max degree: 2
+Average degree: 1.375

@@ -1,0 +1,5 @@
+# Prune build artifacts from the build context. .git is intentionally KEPT — the commit
+# image COPYs it into /mayhem so the grader / PATCH tier have full history (§6.2 item 2).
+**/*.o
+**/*.a
+*.dSYM
